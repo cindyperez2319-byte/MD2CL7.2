@@ -1,0 +1,15 @@
+Comando	            Definición breve	                                Ejemplo de uso
+git --version	     Muestra la versión instalada de Git	            git --version -2.54.0.windows.1
+git init	         Inicializa un repositorio en la carpeta actual	    git init -Initialized empty Git repository in C:/Users/useer17.27/Desktop/Programación Full Stack Javas/Módulo 2/Clase 5/Cindy_PérezMD2CL5/.git/
+git add	             Agrega cambios al área de preparación (staging)	git add . (agrega todos los archivos)-$ git add comandos_git.txt
+git commit	         Registra los cambios con un mensaje descriptivo	git commit -m "Primer commit"-$ git commit -m "estoy segura de este commit"
+git status	         Muestra el estado del repositorio	git status      
+
+Ejemplo de git status: $ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   comandos_git.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
